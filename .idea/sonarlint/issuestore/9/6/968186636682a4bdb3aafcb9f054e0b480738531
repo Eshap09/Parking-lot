@@ -1,0 +1,9 @@
+
+z
+java:S1104"XMake COMMAND_NAME a static final constant or non-public and provide accessors if needed.(º¸ûÿÿÿÿÿ8Û»†3
+T
+java:S1444"2Make this "public static COMMAND_NAME" field final(º¸ûÿÿÿÿÿ8Ü»†3
+y
+java:S3008"WRename this field "COMMAND_NAME" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(º¸ûÿÿÿÿÿ8á»†3
+L	java:S106"+Replace this use of System.out by a logger.(…„ë“ıÿÿÿÿ8¶›º†3
+L	java:S106""+Replace this use of System.out by a logger.(Íí®Àøÿÿÿÿ8·›º†3

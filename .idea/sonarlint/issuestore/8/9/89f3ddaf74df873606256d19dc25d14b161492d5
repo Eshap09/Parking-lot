@@ -1,0 +1,15 @@
+
+e
+java:S3824&"HReplace this "Map.containsKey()" with a call to "Map.computeIfAbsent()".(Ï§îå8§ú†3
+t
+java:S3008"WRename this field "MAX_CAPACITY" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¨¸•Ã8Ô¸«‹†3
+X	java:S125"<This block of commented-out lines of code should be removed.(º©‘Ï8Ö¸«‹†3
+]	java:S125"<This block of commented-out lines of code should be removed.(ØŸÔ‚úÿÿÿÿ8˜™Ã‹†3
+X	java:S125#"<This block of commented-out lines of code should be removed.(ñ• É8Ô°Ã‹†3
+X	java:S125/"<This block of commented-out lines of code should be removed.(¸ñÄş8¹ÃÃ‹†3
+h
+java:S1128"FRemove this unused import 'org.example.exception.ParkingLotException'.(—¸øºÿÿÿÿÿ8°ú†3
+k
+java:S1128"NRemove this unused import 'org.example.model.ParkingStrategy.ParkingStrategy'.(÷ßœŒ8°ú†3
+M
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±Äøÿÿÿÿ8°ú†3

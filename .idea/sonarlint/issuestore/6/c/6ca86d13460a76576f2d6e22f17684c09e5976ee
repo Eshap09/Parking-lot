@@ -1,0 +1,9 @@
+
+X	java:S125"<This block of commented-out lines of code should be removed.(ÉĞ£8Œæ‡†3
+]	java:S125="<This block of commented-out lines of code should be removed.(¥úçãûÿÿÿÿ8‘æ‡†3
+o
+java:S6204E"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8…¾ú†3
+O
+java:S1611D"2Remove the parentheses around the "slot" parameter(éëùÖ8”æ‡†3
+h
+java:S1128"FRemove this unused import 'org.example.exception.ParkingLotException'.(—¸øºÿÿÿÿÿ8‰¾ú†3
